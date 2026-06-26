@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Meghdad IT Admin Panel
 
-## Getting Started
+Admin panel for an e-commerce platform built with Next.js App Router. The project includes authentication, route protection, user management, product management, category management, and a modern dashboard UI inspired by the Meghdad IT website.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Authentication & Security
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* User registration and login
+* JWT-based authentication
+* Protected routes using Next.js Middleware
+* Password hashing with bcryptjs
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Admin Dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Modern admin panel built with Shadcn UI
+* User management system
+* Product management system
+* Category management system
 
-## Learn More
+### User Management
 
-To learn more about Next.js, take a look at the following resources:
+* Users list
+* Search users
+* Edit user information
+* Delete users
+* Pagination support
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Product Management
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Create new products
+* Edit products
+* Delete products
+* Search products
+* Filter products
+* Pagination support
 
-## Deploy on Vercel
+### Category Management
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Create categories
+* Categories list
+* Manage product categories
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Forms & Validation
+
+* React Hook Form
+* Zod validation
+* Client-side and server-side validation
+
+### Data Fetching
+
+* TanStack Query (React Query)
+* Axios
+* Optimized server communication
+* Query caching and synchronization
+
+## Tech Stack
+
+### Frontend
+
+* Next.js 16 (App Router)
+* React 19
+* TypeScript
+* Tailwind CSS
+* Shadcn UI
+
+### Backend
+
+* Next.js API Routes
+* MongoDB
+* Mongoose
+* JWT Authentication
+
+### State & Data Management
+
+* TanStack Query
+* Axios
+
+### Forms & Validation
+
+* React Hook Form
+* Zod
+
+### UI Libraries
+
+* Shadcn UI
+* Radix UI
+* Lucide React
+* React Hot Toast
+
+### Rich Text Editor
+
+* Tiptap Editor
+
+
+## Screenshots
+
+Add screenshots of:
+
+![home page](./public/screenshots/home.png)
+![login page](./public/screenshots/login.png)
+![register page](./public/screenshots/register.png)
+![users list](./public/screenshots/users.png)
+![edit user](./public/screenshots/editUser.png)
+![categories page](./public/screenshots/categories.png)
+![add product form](./public/screenshots/addProduct.png)
+![products list](./public/screenshots/products.png)
+![delete modal](./public/screenshots/delete.png)
+![filter modal](./public/screenshots/filter.png)
+![editProduct](./public/screenshots/editProduct.png)
+
+## Demo
+
+[wathcing demo in youtube](https://youtu.be/DemQD-IN9_w)
+
+
+## Author
+
+Developed as a portfolio project using Next.js App Router and modern React ecosystem tools.

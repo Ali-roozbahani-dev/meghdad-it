@@ -1,0 +1,59 @@
+@reference "tailwindcss";
+
+@layer utilities {
+    .desktopTopHeader{
+        @apply flex justify-between items-center py-2 max-w-300 mx-auto px-2
+    }
+    .desktopTopHeader > ul > li{
+        @apply inline-block relative  text-[13px]
+    }
+    .desktopTopHeader > div > a{
+        @apply flex 
+    }
+    .desktopTopHeader > div > a > span{
+        @apply  block me-4
+    }
+    .divider{
+        @apply w-full border-y border-[#f0f0f0] py-0.5 
+    }
+    .centerHeader{
+        @apply flex justify-between py-5 items-center
+    }
+    .cartLink{
+        @apply flex border-2 border-[rgb(228,228,228)] rounded-md px-5 py-2.5 text-[18px]
+    }
+    .cartLink > div{
+        @apply relative me-1
+    }
+    .cartLink > div > span{
+        @apply absolute -bottom-1 -right-1 bg-[rgb(244,59,134)] text-white rounded-full text-center text-[12px] w-4 h-4 
+    }
+    .loginBtn{
+        @apply flex 
+    }
+    .loginBtn > a{
+        @apply flex mx-1
+    } 
+    .loginBtn  span{
+        @apply inline-block ps-3
+    } 
+    .panelLink{
+        @apply shadow px-3 py-2 rounded-md
+    }
+    .searchField{
+        @apply bg-[rgb(240,240,241)] h-12 w-140 rounded-md overflow-hidden flex
+    }
+    .searchField > input{ 
+        @apply px-7 flex-1    
+    }
+    .searchField > button{
+        @apply inline-block px-3 h-full
+    }
+    
+    .navbarItem{
+        @apply inline-flex items-center relative cursor-default text-[14px] pb-5 
+    }
+    .navbarItem > svg{
+        @apply ms-1.5 
+    }
+}
