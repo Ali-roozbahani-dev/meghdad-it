@@ -16,6 +16,7 @@ export default function Categories() {
   }
 
   const categories = data?.categories || [];
+  
 
   return (
     <>      
